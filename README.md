@@ -8,9 +8,9 @@ Astro 7 기반의 개인 브랜딩 홈페이지 스타터입니다. 한국어 �
 - `src/styles/global.css`: 미리보기의 반응형 스타일
 - `career-work-site-source.tar.xz`: Astro 프로젝트 전체 원본 소스코드 압축 파일
 
-## 정적 미리보기
+## Vercel 정적 테스트 배포
 
-현재 저장소는 `index.html`을 시작 페이지로 제공하므로 정적 사이트로 미리보기 배포를 할 수 있습니다. Vercel에서 Framework Preset을 Other로 선택하고 Build Command 없이 Output Directory를 `.`로 설정하면 됩니다.
+현재 저장소는 `public/index.html`을 시작 페이지로 제공하는 정적 미리보기 버전입니다. Vercel에서 Framework Preset은 Other, Build Command는 비워 두고, Output Directory는 `public`으로 설정합니다. 저장소의 `vercel.json`에도 해당 출력 폴더가 설정되어 있습니다. 자세한 단계는 `DEPLOYMENT.md`를 확인하세요.
 
 ## Astro 프로젝트로 개발하기
 
@@ -62,7 +62,7 @@ featured: false
 
 ## 배포
 
-정적 미리보기는 Vercel에서 정적 사이트로 배포할 수 있습니다. Astro 원본을 저장소 루트에 풀어놓은 뒤에는 Framework Preset을 Astro로 선택하고 Build Command `npm run build`, Output Directory `dist`를 사용합니다.
+현재 정적 미리보기의 Vercel 설정은 Framework Preset `Other`, Build Command 비움, Output Directory `public`입니다. Astro 원본으로 전환한 뒤에는 Framework Preset `Astro`, Build Command `npm run build`, Output Directory `dist`로 변경합니다.
 
 ## 참고
 
