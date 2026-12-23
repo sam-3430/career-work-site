@@ -6,7 +6,7 @@ Astro 7 기반의 개인 브랜딩 홈페이지 스타터입니다. 한국어 �
 
 - `index.html`: 바로 확인할 수 있는 정적 홈페이지 미리보기
 - `src/styles/global.css`: 미리보기의 반응형 스타일
-- `career-work-site-source.zip`: Astro 프로젝트 전체 원본 소스코드 압축 파일
+- `career-work-site-source.tar.xz`: Astro 프로젝트 전체 원본 소스코드 압축 파일
 
 ## 정적 미리보기
 
@@ -14,8 +14,8 @@ Astro 7 기반의 개인 브랜딩 홈페이지 스타터입니다. 한국어 �
 
 ## Astro 프로젝트로 개발하기
 
-1. `career-work-site-source.zip` 파일을 내려받아 압축을 풉니다.
-2. 압축 안의 `career-work-site/` 폴더 안에 있는 파일과 폴더를 저장소 루트로 복사합니다.
+1. `career-work-site-source.tar.xz` 파일을 내려받아 7-Zip 또는 tar 명령으로 압축을 풉니다.
+2. 압축 안의 `career-work-site/` 폴더 안에 있는 파일과 폴더를 저장소 루트로 복사합니다. Windows 터미널에서는 `tar -xf career-work-site-source.tar.xz`로 풀 수 있습니다.
 3. 로컬에서 Node.js 22.23.4 이상과 npm을 준비합니다.
 4. 프로젝트 폴더에서 다음 명령을 실행합니다.
 
